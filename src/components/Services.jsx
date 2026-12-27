@@ -5,6 +5,9 @@ import {
   Cloud,
   Palette,
   Database,
+  Bot,
+  Globe,
+  FlaskConical,
   Check,
   ArrowUpRight,
   ArrowLeft,
@@ -46,6 +49,24 @@ const services = [
     color: "#5A8EF6",
     title: "UI/UX Design",
     desc: "Interfaces designed around what your users are trying to do, backed by a design system that keeps every screen consistent.",
+  },
+  {
+    icon: Bot,
+    color: "#D06AE8",
+    title: "AI Auto & Robotic Software Development",
+    desc: "Intelligent software for AI-powered automation, robotic workflows, machine vision, and connected autonomous systems — designed around practical use cases.",
+  },
+  {
+    icon: Globe,
+    color: "#49D9E8",
+    title: "Website Creation Services",
+    desc: "Modern business websites, landing pages, and digital platforms with responsive layouts, clear messaging, and a polished user experience.",
+  },
+  {
+    icon: FlaskConical,
+    color: "#5A8EF6",
+    title: "Research & Development",
+    desc: "Exploratory research and concept development across AI, software, robotics, and emerging technologies — turning early questions into structured prototypes and practical directions.",
   },
 ];
 
