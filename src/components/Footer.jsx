@@ -8,6 +8,7 @@ const links = {
     { label: "Services", to: "/services" },
     { label: "Products", to: "/products" },
     { label: "Contact", to: "/contact" },
+    { label: "Careers", to: "/contact" },
   ],
   Explore: [
     { label: "Home", to: "/" },
