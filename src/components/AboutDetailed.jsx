@@ -65,6 +65,72 @@ export default function AboutDetailed() {
         </Reveal>
       </section>
 
+      {/* ================= LEADERSHIP & CREATIVE TEAM ================= */}
+      <section className="relative z-10 max-w-6xl mx-auto px-6 py-20">
+        <Reveal className="text-center mb-14">
+          <span className="orbitron text-xs tracking-[0.3em] uppercase text-[#49D9E8]">
+            The People Behind MicroPlex
+          </span>
+          <h2 className="orbitron text-2xl md:text-4xl font-bold text-gray-100 mt-3">
+            Vision. Engineering. Creativity.
+          </h2>
+          <p className="text-gray-400 text-sm md:text-base max-w-2xl mx-auto mt-4 leading-relaxed">
+            Every ambitious idea needs direction, thoughtful engineering, and a strong visual language.
+            Meet the people shaping the MicroPlex experience.
+          </p>
+        </Reveal>
+        <div className="grid md:grid-cols-3 gap-6">
+          {[
+            {
+              initials: "TA",
+              name: "Tahir Ayyub",
+              role: "Founder",
+              color: "#D06AE8",
+              quote: "Setting the direction, bringing people and ideas together, and keeping the bigger vision in focus.",
+              detail: "Leadership & Vision",
+            },
+            {
+              initials: "KH",
+              name: "Khizar Hayat",
+              role: "Software Developer",
+              color: "#49D9E8",
+              quote: "Building the digital foundations that turn concepts into useful, reliable experiences.",
+              detail: "Software & Engineering",
+            },
+            {
+              initials: "HN",
+              name: "Hammad Nadeem",
+              role: "Graphic Designer",
+              color: "#5A8EF6",
+              quote: "Giving ideas a visual voice through considered design, clear communication, and creative detail.",
+              detail: "Visual Design & Identity",
+            },
+          ].map((person, i) => (
+            <Reveal key={person.name} delay={i * 0.1}>
+              <TiltCard glow={person.color} className="h-full p-7 flex flex-col items-center text-center gap-4">
+                <div
+                  className="h-28 w-28 rounded-full flex items-center justify-center border-2 border-dashed bg-white/[0.04]"
+                  style={{ borderColor: `${person.color}88`, boxShadow: `0 0 35px ${person.color}22` }}
+                  aria-label={`Photo placeholder for ${person.name}`}
+                >
+                  <span className="orbitron text-3xl font-bold" style={{ color: person.color }}>
+                    {person.initials}
+                  </span>
+                </div>
+                <div>
+                  <h3 className="orbitron text-lg font-bold text-white">{person.name}</h3>
+                  <p className="text-sm mt-1" style={{ color: person.color }}>{person.role}</p>
+                </div>
+                <p className="text-gray-400 text-sm leading-relaxed">{person.quote}</p>
+                <span className="mt-auto text-[10px] orbitron tracking-[0.18em] uppercase text-gray-600">
+                  {person.detail}
+                </span>
+              </TiltCard>
+            </Reveal>
+          ))}
+        </div>
+      </section>
+
       {/* ================= RESEARCH VERTICALS ================= */}
       <section className="relative z-10 max-w-6xl mx-auto px-6 py-24">
         <Reveal className="text-center mb-14">
