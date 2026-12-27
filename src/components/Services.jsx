@@ -61,7 +61,7 @@ export default function Services() {
     <main id="services" className="w-full bg-black relative overflow-hidden">
       <Seo
         title="Services"
-        description="Web apps, mobile apps, custom software, cloud/DevOps, and UI/UX design — everything you need to ship software that lasts."
+        description="Website creation, AI and robotic software development, research and development, mobile apps, cloud infrastructure, and custom software."
       />
       <Orb side="right" top="10%" offset={210} />
       <Orb side="left" top="80%" offset={210} delay={4} />
