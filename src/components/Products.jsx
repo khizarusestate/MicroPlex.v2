@@ -206,6 +206,43 @@ export default function Products() {
         </Reveal>
       </section>
 
+      {/* ---------- POINT PRODUCTS ---------- */}
+      <section className="relative z-10 max-w-6xl mx-auto px-6 py-16">
+        <Reveal className="relative overflow-hidden rounded-3xl bg-white/[0.04] backdrop-blur-xl border border-[#49D9E8]/20 p-8 md:p-14">
+          <div className="absolute inset-0 bg-grid opacity-30 pointer-events-none" />
+          <div className="relative z-10 flex flex-col md:flex-row md:items-end justify-between gap-5 mb-8">
+            <div>
+              <span className="orbitron text-[10px] tracking-[0.3em] uppercase text-[#49D9E8]">
+                Product Showcase
+              </span>
+              <h2 className="orbitron text-2xl md:text-3xl font-bold text-gray-100 mt-3">
+                Point Products
+              </h2>
+            </div>
+            <span className="w-fit px-3 py-1 rounded-full border border-white/15 bg-white/5 text-gray-400 text-[10px] orbitron tracking-wider">
+              CATALOGUE UPDATES COMING
+            </span>
+          </div>
+          <p className="relative z-10 text-gray-400 text-sm md:text-base leading-relaxed max-w-3xl mb-8">
+            Explore individual products selected for practical value, thoughtful design, and everyday utility.
+            Our product catalogue is being prepared — detailed listings, specifications, and availability will appear here as items are introduced.
+          </p>
+          <div className="relative z-10 grid sm:grid-cols-3 gap-4">
+            {[
+              { number: "01", title: "Featured Products", desc: "A curated selection of individual products." },
+              { number: "02", title: "Product Details", desc: "Specifications and useful information for each listing." },
+              { number: "03", title: "Availability", desc: "Current availability and purchase information as listings go live." },
+            ].map((item) => (
+              <div key={item.number} className="rounded-2xl border border-white/10 bg-black/30 p-6">
+                <span className="orbitron text-xs text-[#5A8EF6]">{item.number}</span>
+                <h3 className="orbitron text-sm font-bold text-gray-100 mt-3">{item.title}</h3>
+                <p className="text-gray-500 text-xs leading-relaxed mt-2">{item.desc}</p>
+              </div>
+            ))}
+          </div>
+        </Reveal>
+      </section>
+
       {/* ---------- CTA ---------- */}
       <section className="relative z-10 flex flex-col items-center gap-6 px-6 py-24 text-center">
         <Reveal className="flex flex-col items-center gap-6">
